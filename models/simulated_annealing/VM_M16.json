@@ -1,0 +1,291 @@
+{
+ "workstations": 16,
+ "change": "VM",
+ "current": {
+  "t_start": 0.02,
+  "t_end": 0.005
+ },
+ "default": {
+  "t_start": 0.02,
+  "t_end": 0.005
+ },
+ "mean_seconds_per_run": 1.209821328890717,
+ "grid": [
+  {
+   "start": "current",
+   "t_start": 0.01,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.2122126210790104
+  },
+  {
+   "start": "current",
+   "t_start": 0.01,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.20044933693341754
+  },
+  {
+   "start": "current",
+   "t_start": 0.01,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.20547602037104615
+  },
+  {
+   "start": "current",
+   "t_start": 0.02,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.20209257970251412
+  },
+  {
+   "start": "current",
+   "t_start": 0.02,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.20038467862201167
+  },
+  {
+   "start": "current",
+   "t_start": 0.02,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.21948864187191866
+  },
+  {
+   "start": "current",
+   "t_start": 0.02,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.26542283100643527
+  },
+  {
+   "start": "current",
+   "t_start": 0.05,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.20360070167425753
+  },
+  {
+   "start": "current",
+   "t_start": 0.05,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.20701125125652886
+  },
+  {
+   "start": "current",
+   "t_start": 0.05,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.23212522533792515
+  },
+  {
+   "start": "current",
+   "t_start": 0.05,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.29750913085109126
+  },
+  {
+   "start": "current",
+   "t_start": 0.2,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.20792846308473842
+  },
+  {
+   "start": "current",
+   "t_start": 0.2,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.2147942557170021
+  },
+  {
+   "start": "current",
+   "t_start": 0.2,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.23984887678951902
+  },
+  {
+   "start": "current",
+   "t_start": 0.2,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.32054872906409976
+  },
+  {
+   "start": "current",
+   "t_start": 0.5,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.20970354349252082
+  },
+  {
+   "start": "current",
+   "t_start": 0.5,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.215105683876993
+  },
+  {
+   "start": "current",
+   "t_start": 0.5,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.25202009630787753
+  },
+  {
+   "start": "current",
+   "t_start": 0.5,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.3255838032369432
+  },
+  {
+   "start": "current",
+   "t_start": 1.0,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.21274039807939268
+  },
+  {
+   "start": "current",
+   "t_start": 1.0,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.22012931086753038
+  },
+  {
+   "start": "current",
+   "t_start": 1.0,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.25476833776882213
+  },
+  {
+   "start": "current",
+   "t_start": 1.0,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.331600910494836
+  },
+  {
+   "start": "default",
+   "t_start": 0.01,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.21609101499060665
+  },
+  {
+   "start": "default",
+   "t_start": 0.01,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.20144163686554328
+  },
+  {
+   "start": "default",
+   "t_start": 0.01,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.20657175674572267
+  },
+  {
+   "start": "default",
+   "t_start": 0.02,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.19968096188147413
+  },
+  {
+   "start": "default",
+   "t_start": 0.02,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.19811308492248922
+  },
+  {
+   "start": "default",
+   "t_start": 0.02,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.21861743537067524
+  },
+  {
+   "start": "default",
+   "t_start": 0.02,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.2653741985341631
+  },
+  {
+   "start": "default",
+   "t_start": 0.05,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.2041527337453668
+  },
+  {
+   "start": "default",
+   "t_start": 0.05,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.2061039594528618
+  },
+  {
+   "start": "default",
+   "t_start": 0.05,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.23341921861271173
+  },
+  {
+   "start": "default",
+   "t_start": 0.05,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.29756683499704273
+  },
+  {
+   "start": "default",
+   "t_start": 0.2,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.2081261117372217
+  },
+  {
+   "start": "default",
+   "t_start": 0.2,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.21488696802997956
+  },
+  {
+   "start": "default",
+   "t_start": 0.2,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.24130849708745336
+  },
+  {
+   "start": "default",
+   "t_start": 0.2,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.31708186677264727
+  },
+  {
+   "start": "default",
+   "t_start": 0.5,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.20924199907087382
+  },
+  {
+   "start": "default",
+   "t_start": 0.5,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.21337951954600334
+  },
+  {
+   "start": "default",
+   "t_start": 0.5,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.24819293511386667
+  },
+  {
+   "start": "default",
+   "t_start": 0.5,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.3262606007024679
+  },
+  {
+   "start": "default",
+   "t_start": 1.0,
+   "t_end": 0.002,
+   "mean_cost_ratio": 0.2124888124610744
+  },
+  {
+   "start": "default",
+   "t_start": 1.0,
+   "t_end": 0.005,
+   "mean_cost_ratio": 0.21596501271812152
+  },
+  {
+   "start": "default",
+   "t_start": 1.0,
+   "t_end": 0.01,
+   "mean_cost_ratio": 0.25312955984739777
+  },
+  {
+   "start": "default",
+   "t_start": 1.0,
+   "t_end": 0.02,
+   "mean_cost_ratio": 0.32696188672075194
+  }
+ ]
+}

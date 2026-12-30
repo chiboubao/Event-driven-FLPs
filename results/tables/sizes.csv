@@ -1,0 +1,10 @@
+measure,workstations_4,workstations_9,workstations_16
+"layouts, one per family of 8",4.8e+05,2.3e+16,1.7e+33
+positions of a pickup point,36,72,120
+moves of PPO and simulated annealing,34,99,232
+moves in an episode of PPO,40,72,128
+different demands of the test,619,624,624
+"flows, mean",4.9,10.2,17.6
+binary variables,320,1620,5120
+"all variables, mean",8010,59583,272674
+"constraints, mean",435,1634,4491

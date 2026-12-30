@@ -1,0 +1,48 @@
+GUROBI AGAINST HiGHS ON THE SAME MILP   (made by experiments/analyse/solvers.py)
+
+15 minutes at most and 1 thread per demand, 4 demands at a time, same computer
+
+
+4 WORKSTATIONS
+
+619 different demands            HiGHS  Gurobi
+------------------------------  ------  ------
+optimum proven                     619     619
+mean seconds                       1.1     0.2
+median seconds                     0.6     0.1
+total cost of the best layouts  82,038  82,038
+total of the lower bounds       82,038  82,038
+
+proven by both (619): HiGHS time / Gurobi time, median 5.6, from 0.9 to 27.4
+check: 0 demands where one solver is cheaper than an optimum proven by the other (must be 0)
+check: 619 demands out of 619 where both optima are the lowest cost of all the layouts, listed one by one
+
+
+9 WORKSTATIONS
+
+624 different demands             HiGHS   Gurobi
+------------------------------  -------  -------
+optimum proven                      271      530
+mean seconds                      593.4    253.1
+median seconds                    900.5     36.2
+total cost of the best layouts  328,793  313,347
+total of the lower bounds       103,474  268,738
+
+proven by both (271): HiGHS time / Gurobi time, median 13.9, from 2.4 to 127.4
+the 353 others: Gurobi cheaper on 204, same cost on 143, dearer on 6; total cost -5.5%
+check: 0 demands where one solver is cheaper than an optimum proven by the other (must be 0)
+
+
+16 WORKSTATIONS
+
+624 different demands             HiGHS   Gurobi
+------------------------------  -------  -------
+optimum proven                       57      146
+mean seconds                      834.0    727.8
+median seconds                    902.3    900.8
+total cost of the best layouts  847,075  697,051
+total of the lower bounds        43,411  108,692
+
+proven by both (57): HiGHS time / Gurobi time, median 13.5, from 2.4 to 83.8
+the 567 others: Gurobi cheaper on 453, same cost on 83, dearer on 31; total cost -17.7%
+check: 0 demands where one solver is cheaper than an optimum proven by the other (must be 0)

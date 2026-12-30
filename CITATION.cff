@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this code or these data, please cite the paper below.
+type: software
+title: "event-driven-flp: facility layout redesign under unexpected demand changes"
+version: 1.0.0
+authors:
+  - family-names: Chiboub
+    given-names: Amine
+license: Apache-2.0
+repository-code: https://github.com/chiboubao/event-driven-flp
+preferred-citation:
+  type: article
+  status: in-preparation
+  title: "Exact, heuristic and learning methods for facility layout redesign under unexpected demand changes: a comparison at equal computing time"
+  authors:
+    - family-names: Chiboub
+      given-names: Amine
+  year: 2026

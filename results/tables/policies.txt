@@ -1,0 +1,51 @@
+THE PPO POLICIES: KIND OF TRAINING, AND RULE OF NO RETURN   (made by experiments/analyse/policies.py)
+
+score: 0 = default layout, 100 = best layout of Gurobi after 15 minutes; mean over 300 demand changes
+low, medium, high: intensity of the change
+changed: workstations whose site, corner or shape changed, per demand change
+rule: an episode never goes back to a layout already visited
+
+workstations  tested on  trained on  rule  score   low  medium  high  changed
+------------  ---------  ----------  ----  -----  ----  ------  ----  -------
+4             FM         FM          yes    97.0  96.8    96.7  97.5      0.8
+4             FM         FM          no     94.1  94.1    93.4  94.8      0.4
+4             FM         VM          yes    96.8  96.4    96.4  97.4      0.8
+4             FM         VM          no     94.5  94.4    94.0  95.3      0.5
+4             VM         FM          yes    97.9  97.8    97.3  98.5      2.7
+4             VM         FM          no     94.6  94.9    93.8  95.3      2.3
+4             VM         VM          yes    97.6  97.5    97.0  98.1      2.7
+4             VM         VM          no     95.2  95.2    94.3  96.0      2.4
+9             FM         FM          yes    97.0  97.9    97.1  96.0      2.9
+9             FM         FM          no     95.0  95.7    95.5  93.7      2.4
+9             FM         VM          yes    97.0  97.6    97.5  96.1      3.0
+9             FM         VM          no     95.5  96.3    95.9  94.4      2.5
+9             VM         FM          yes    95.4  95.2    95.4  95.7      7.0
+9             VM         FM          no     93.0  92.3    92.8  93.8      6.7
+9             VM         VM          yes    95.7  95.4    95.8  95.9      7.1
+9             VM         VM          no     93.8  93.0    93.8  94.7      6.8
+16            FM         FM          yes    98.5  98.4    99.0  98.2      6.0
+16            FM         FM          no     97.0  97.1    98.1  96.0      5.4
+16            FM         VM          yes    99.4  99.6    99.8  98.7      6.2
+16            FM         VM          no     98.1  98.3    98.7  97.2      5.7
+16            VM         FM          yes    96.3  96.2    95.7  97.1     12.9
+16            VM         FM          no     94.8  94.5    94.4  95.6     12.6
+16            VM         VM          yes    97.5  97.4    96.9  98.3     13.1
+16            VM         VM          no     96.0  95.7    95.5  96.9     12.8
+
+
+DIFFERENCES OF SCORE: mean over the 75 scenarios, 95% interval, and Wilcoxon signed-rank test corrected for the 6 cases (Holm)
+
+difference                                  case   mean  95% interval       p
+------------------------------------------  -----  ----  ------------  ------
+trained on VM - trained on FM               4 FM   -0.2  [-0.7, +0.2]   0.161
+trained on VM - trained on FM               4 VM   -0.3  [-0.6, -0.1]   0.008
+trained on VM - trained on FM               9 FM   +0.1  [-0.3, +0.4]   0.463
+trained on VM - trained on FM               9 VM   +0.3  [-0.0, +0.6]   0.026
+trained on VM - trained on FM               16 FM  +0.9  [+0.5, +1.2]  <0.001
+trained on VM - trained on FM               16 VM  +1.2  [+0.9, +1.4]  <0.001
+with the rule - without it (trained on VM)  4 FM   +2.2  [+1.5, +3.0]  <0.001
+with the rule - without it (trained on VM)  4 VM   +2.4  [+1.8, +2.9]  <0.001
+with the rule - without it (trained on VM)  9 FM   +1.5  [+1.1, +1.9]  <0.001
+with the rule - without it (trained on VM)  9 VM   +1.9  [+1.6, +2.2]  <0.001
+with the rule - without it (trained on VM)  16 FM  +1.3  [+1.0, +1.6]  <0.001
+with the rule - without it (trained on VM)  16 VM  +1.5  [+1.2, +1.8]  <0.001

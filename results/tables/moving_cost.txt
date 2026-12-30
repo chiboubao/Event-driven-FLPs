@@ -1,0 +1,109 @@
+BREAK-EVEN MOVING COST   (made by experiments/analyse/moving_cost.py)
+
+Redesign at every demand change, against keeping the layout of period 1, over the 4 changes of the 75 test scenarios
+saved: travel cost saved by redesigning, in % of the travel cost of the kept layout
+changed: workstations changed per demand change (site, corner or shape); sites: moved to another site
+break-even: redesigning is cheaper in total while changing one workstation costs less than this, in % of the travel
+            cost of one period with the kept layout
+
+The solvers do not see the layout in place, so they change more workstations than needed. Each method is compared
+with its own layout of period 1: compare the break-even of the methods, not their savings.
+
+case   method                    intensity  saved  changed  sites  break-even
+-----  ------------------------  ---------  -----  -------  -----  ----------
+4 FM   PPO, best of 16           all        13.0%     0.83   0.28       15.6%
+4 FM   PPO, best of 16           low         6.8%     0.30   0.11       23.1%
+4 FM   PPO, best of 16           medium      7.9%     0.45   0.14       17.4%
+4 FM   PPO, best of 16           high       21.3%     1.74   0.60       12.2%
+4 FM   SA, same time             all        14.6%     0.80   0.27       18.3%
+4 FM   SA, same time             low         3.1%     0.23   0.08       13.5%
+4 FM   SA, same time             medium      7.0%     0.48   0.18       14.5%
+4 FM   SA, same time             high       26.7%     1.69   0.55       15.8%
+4 FM   MILP with Gurobi, 15 min  all        10.8%     1.12   0.43        9.6%
+4 FM   MILP with Gurobi, 15 min  low         1.1%     0.69   0.36        1.5%
+4 FM   MILP with Gurobi, 15 min  medium      1.7%     0.92   0.28        1.8%
+4 FM   MILP with Gurobi, 15 min  high       23.0%     1.76   0.66       13.1%
+4 FM   MILP with HiGHS, 15 min   all        10.8%     1.06   0.43       10.2%
+4 FM   MILP with HiGHS, 15 min   low         1.1%     0.50   0.30        2.1%
+4 FM   MILP with HiGHS, 15 min   medium      1.7%     0.87   0.32        1.9%
+4 FM   MILP with HiGHS, 15 min   high       23.0%     1.80   0.66       12.8%
+4 VM   PPO, best of 16           all        58.2%     2.73   0.98       21.3%
+4 VM   PPO, best of 16           low        50.8%     2.34   0.86       21.8%
+4 VM   PPO, best of 16           medium     61.5%     2.56   0.83       24.0%
+4 VM   PPO, best of 16           high       61.4%     3.30   1.26       18.6%
+4 VM   SA, same time             all        65.3%     2.75   1.00       23.7%
+4 VM   SA, same time             low        60.2%     2.51   0.85       24.0%
+4 VM   SA, same time             medium     68.3%     2.39   0.84       28.6%
+4 VM   SA, same time             high       67.3%     3.35   1.31       20.1%
+4 VM   MILP with Gurobi, 15 min  all        68.1%     2.81   1.05       24.2%
+4 VM   MILP with Gurobi, 15 min  low        63.0%     2.62   1.00       24.0%
+4 VM   MILP with Gurobi, 15 min  medium     71.1%     2.44   0.78       29.1%
+4 VM   MILP with Gurobi, 15 min  high       69.9%     3.37   1.38       20.7%
+4 VM   MILP with HiGHS, 15 min   all        63.7%     2.73   1.05       23.3%
+4 VM   MILP with HiGHS, 15 min   low        58.4%     2.61   1.04       22.4%
+4 VM   MILP with HiGHS, 15 min   medium     67.0%     2.33   0.80       28.7%
+4 VM   MILP with HiGHS, 15 min   high       65.5%     3.25   1.30       20.2%
+9 FM   PPO, best of 16           all        14.5%     3.02   1.67        4.8%
+9 FM   PPO, best of 16           low         5.6%     1.84   0.93        3.0%
+9 FM   PPO, best of 16           medium      9.3%     2.45   1.24        3.8%
+9 FM   PPO, best of 16           high       26.2%     4.77   2.83        5.5%
+9 FM   SA, same time             all        16.2%     4.05   2.60        4.0%
+9 FM   SA, same time             low         7.9%     2.70   1.69        2.9%
+9 FM   SA, same time             medium      8.8%     3.43   2.10        2.6%
+9 FM   SA, same time             high       28.9%     6.02   4.01        4.8%
+9 FM   MILP with Gurobi, 15 min  all        12.8%     6.00   4.27        2.1%
+9 FM   MILP with Gurobi, 15 min  low         1.6%     5.35   3.81        0.3%
+9 FM   MILP with Gurobi, 15 min  medium      4.8%     5.54   3.86        0.9%
+9 FM   MILP with Gurobi, 15 min  high       28.2%     7.10   5.13        4.0%
+9 FM   MILP with HiGHS, 15 min   all        13.1%     6.39   4.57        2.1%
+9 FM   MILP with HiGHS, 15 min   low         1.8%     5.86   4.27        0.3%
+9 FM   MILP with HiGHS, 15 min   medium      5.5%     6.05   4.24        0.9%
+9 FM   MILP with HiGHS, 15 min   high       28.4%     7.25   5.20        3.9%
+9 VM   PPO, best of 16           all        62.1%     7.13   4.82        8.7%
+9 VM   PPO, best of 16           low        55.1%     6.05   3.87        9.1%
+9 VM   PPO, best of 16           medium     59.8%     7.13   4.63        8.4%
+9 VM   PPO, best of 16           high       70.4%     8.19   5.98        8.6%
+9 VM   SA, same time             all        63.3%     8.07   5.64        7.8%
+9 VM   SA, same time             low        56.9%     7.36   4.98        7.7%
+9 VM   SA, same time             medium     60.8%     8.15   5.62        7.5%
+9 VM   SA, same time             high       71.2%     8.69   6.33        8.2%
+9 VM   MILP with Gurobi, 15 min  all        68.7%     8.31   6.21        8.3%
+9 VM   MILP with Gurobi, 15 min  low        62.9%     7.88   5.67        8.0%
+9 VM   MILP with Gurobi, 15 min  medium     66.2%     8.32   6.27        8.0%
+9 VM   MILP with Gurobi, 15 min  high       76.1%     8.72   6.68        8.7%
+9 VM   MILP with HiGHS, 15 min   all        65.6%     8.39   6.27        7.8%
+9 VM   MILP with HiGHS, 15 min   low        58.0%     8.07   6.01        7.2%
+9 VM   MILP with HiGHS, 15 min   medium     64.2%     8.54   6.16        7.5%
+9 VM   MILP with HiGHS, 15 min   high       73.5%     8.57   6.63        8.6%
+16 FM  PPO, best of 16           all        17.6%     6.16   3.49        2.9%
+16 FM  PPO, best of 16           low        10.3%     4.08   2.10        2.5%
+16 FM  PPO, best of 16           medium     11.7%     5.28   2.76        2.2%
+16 FM  PPO, best of 16           high       27.9%     9.12   5.61        3.1%
+16 FM  SA, same time             all        16.5%     8.62   6.88        1.9%
+16 FM  SA, same time             low         6.9%     5.84   4.56        1.2%
+16 FM  SA, same time             medium      6.7%     6.92   5.48        1.0%
+16 FM  SA, same time             high       30.6%    13.12  10.60        2.3%
+16 FM  MILP with Gurobi, 15 min  all        10.6%    14.11  11.40        0.8%
+16 FM  MILP with Gurobi, 15 min  low         0.8%    13.49  10.97        0.1%
+16 FM  MILP with Gurobi, 15 min  medium      1.9%    13.99  11.19        0.1%
+16 FM  MILP with Gurobi, 15 min  high       25.0%    14.84  12.03        1.7%
+16 FM  MILP with HiGHS, 15 min   all        13.1%    14.20  11.89        0.9%
+16 FM  MILP with HiGHS, 15 min   low         3.8%    13.93  11.64        0.3%
+16 FM  MILP with HiGHS, 15 min   medium      7.2%    13.89  11.61        0.5%
+16 FM  MILP with HiGHS, 15 min   high       25.2%    14.79  12.42        1.7%
+16 VM  PPO, best of 16           all        63.2%    13.07  10.04        4.8%
+16 VM  PPO, best of 16           low        54.1%    11.32   7.99        4.8%
+16 VM  PPO, best of 16           medium     65.0%    13.16   9.96        4.9%
+16 VM  PPO, best of 16           high       67.8%    14.74  12.16        4.6%
+16 VM  SA, same time             all        66.8%    15.54  12.99        4.3%
+16 VM  SA, same time             low        57.9%    15.27  12.56        3.8%
+16 VM  SA, same time             medium     68.9%    15.57  12.97        4.4%
+16 VM  SA, same time             high       71.0%    15.77  13.43        4.5%
+16 VM  MILP with Gurobi, 15 min  all        67.5%    15.48  13.02        4.4%
+16 VM  MILP with Gurobi, 15 min  low        59.4%    15.32  12.76        3.9%
+16 VM  MILP with Gurobi, 15 min  medium     70.0%    15.43  12.90        4.5%
+16 VM  MILP with Gurobi, 15 min  high       70.9%    15.70  13.40        4.5%
+16 VM  MILP with HiGHS, 15 min   all        60.5%    15.45  13.03        3.9%
+16 VM  MILP with HiGHS, 15 min   low        49.9%    15.18  12.62        3.3%
+16 VM  MILP with HiGHS, 15 min   medium     64.0%    15.48  13.11        4.1%
+16 VM  MILP with HiGHS, 15 min   high       64.9%    15.70  13.37        4.1%

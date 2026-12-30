@@ -1,0 +1,97 @@
+workstations,change,method,intensity,saved,changed,sites,break_even
+4,FM,"PPO, best of 16",all,12.9669,0.8313,0.2827,15.5977
+4,FM,"PPO, best of 16",low,6.8432,0.296,0.108,23.1188
+4,FM,"PPO, best of 16",medium,7.9059,0.454,0.14,17.4138
+4,FM,"PPO, best of 16",high,21.2838,1.744,0.6,12.204
+4,FM,"SA, same time",all,14.6332,0.8,0.2707,18.2915
+4,FM,"SA, same time",low,3.136,0.232,0.084,13.5174
+4,FM,"SA, same time",medium,7.0066,0.482,0.176,14.5365
+4,FM,"SA, same time",high,26.6558,1.686,0.552,15.8101
+4,FM,"MILP with Gurobi, 15 min",all,10.8095,1.1233,0.4333,9.6227
+4,FM,"MILP with Gurobi, 15 min",low,1.0582,0.69,0.36,1.5336
+4,FM,"MILP with Gurobi, 15 min",medium,1.6702,0.92,0.28,1.8154
+4,FM,"MILP with Gurobi, 15 min",high,23.0324,1.76,0.66,13.0866
+4,FM,"MILP with HiGHS, 15 min",all,10.8095,1.0567,0.4267,10.2298
+4,FM,"MILP with HiGHS, 15 min",low,1.0582,0.5,0.3,2.1164
+4,FM,"MILP with HiGHS, 15 min",medium,1.6702,0.87,0.32,1.9197
+4,FM,"MILP with HiGHS, 15 min",high,23.0324,1.8,0.66,12.7958
+4,VM,"PPO, best of 16",all,58.1914,2.7333,0.984,21.2895
+4,VM,"PPO, best of 16",low,50.841,2.336,0.86,21.7641
+4,VM,"PPO, best of 16",medium,61.5122,2.564,0.832,23.9907
+4,VM,"PPO, best of 16",high,61.4303,3.3,1.26,18.6152
+4,VM,"SA, same time",all,65.3323,2.752,1.0013,23.7399
+4,VM,"SA, same time",low,60.1784,2.512,0.848,23.9564
+4,VM,"SA, same time",medium,68.2694,2.39,0.844,28.5646
+4,VM,"SA, same time",high,67.2922,3.354,1.312,20.0633
+4,VM,"MILP with Gurobi, 15 min",all,68.0813,2.81,1.0533,24.2282
+4,VM,"MILP with Gurobi, 15 min",low,63.0032,2.62,1.0,24.047
+4,VM,"MILP with Gurobi, 15 min",medium,71.0538,2.44,0.78,29.1204
+4,VM,"MILP with Gurobi, 15 min",high,69.9144,3.37,1.38,20.7461
+4,VM,"MILP with HiGHS, 15 min",all,63.6949,2.73,1.0467,23.3315
+4,VM,"MILP with HiGHS, 15 min",low,58.3611,2.61,1.04,22.3606
+4,VM,"MILP with HiGHS, 15 min",medium,66.9842,2.33,0.8,28.7486
+4,VM,"MILP with HiGHS, 15 min",high,65.5445,3.25,1.3,20.1675
+9,FM,"PPO, best of 16",all,14.5175,3.0167,1.6673,4.8124
+9,FM,"PPO, best of 16",low,5.5653,1.838,0.93,3.0279
+9,FM,"PPO, best of 16",medium,9.2511,2.446,1.24,3.7822
+9,FM,"PPO, best of 16",high,26.1509,4.766,2.832,5.487
+9,FM,"SA, same time",all,16.1509,4.0493,2.6,3.9885
+9,FM,"SA, same time",low,7.8738,2.696,1.694,2.9206
+9,FM,"SA, same time",medium,8.8461,3.434,2.098,2.576
+9,FM,"SA, same time",high,28.9436,6.018,4.008,4.8095
+9,FM,"MILP with Gurobi, 15 min",all,12.7754,5.9967,4.2667,2.1304
+9,FM,"MILP with Gurobi, 15 min",low,1.5982,5.35,3.81,0.2987
+9,FM,"MILP with Gurobi, 15 min",medium,4.7698,5.54,3.86,0.861
+9,FM,"MILP with Gurobi, 15 min",high,28.202,7.1,5.13,3.9721
+9,FM,"MILP with HiGHS, 15 min",all,13.0974,6.3867,4.57,2.0507
+9,FM,"MILP with HiGHS, 15 min",low,1.8416,5.86,4.27,0.3143
+9,FM,"MILP with HiGHS, 15 min",medium,5.4959,6.05,4.24,0.9084
+9,FM,"MILP with HiGHS, 15 min",high,28.4283,7.25,5.2,3.9211
+9,VM,"PPO, best of 16",all,62.0942,7.126,4.8227,8.7137
+9,VM,"PPO, best of 16",low,55.0937,6.052,3.866,9.1034
+9,VM,"PPO, best of 16",medium,59.7893,7.134,4.626,8.3809
+9,VM,"PPO, best of 16",high,70.4468,8.192,5.976,8.5995
+9,VM,"SA, same time",all,63.2748,8.0667,5.6407,7.844
+9,VM,"SA, same time",low,56.9195,7.358,4.978,7.7357
+9,VM,"SA, same time",medium,60.7989,8.148,5.616,7.4618
+9,VM,"SA, same time",high,71.249,8.694,6.328,8.1952
+9,VM,"MILP with Gurobi, 15 min",all,68.7071,8.3067,6.2067,8.2713
+9,VM,"MILP with Gurobi, 15 min",low,62.9057,7.88,5.67,7.983
+9,VM,"MILP with Gurobi, 15 min",medium,66.1643,8.32,6.27,7.9524
+9,VM,"MILP with Gurobi, 15 min",high,76.0527,8.72,6.68,8.7216
+9,VM,"MILP with HiGHS, 15 min",all,65.6289,8.3933,6.2667,7.8192
+9,VM,"MILP with HiGHS, 15 min",low,57.9861,8.07,6.01,7.1854
+9,VM,"MILP with HiGHS, 15 min",medium,64.2004,8.54,6.16,7.5176
+9,VM,"MILP with HiGHS, 15 min",high,73.5437,8.57,6.63,8.5815
+16,FM,"PPO, best of 16",all,17.5779,6.162,3.4893,2.8526
+16,FM,"PPO, best of 16",low,10.3352,4.082,2.096,2.5319
+16,FM,"PPO, best of 16",medium,11.7083,5.28,2.764,2.2175
+16,FM,"PPO, best of 16",high,27.8774,9.124,5.608,3.0554
+16,FM,"SA, same time",all,16.515,8.624,6.8807,1.915
+16,FM,"SA, same time",low,6.8949,5.836,4.558,1.1814
+16,FM,"SA, same time",medium,6.721,6.916,5.484,0.9718
+16,FM,"SA, same time",high,30.6475,13.12,10.6,2.3359
+16,FM,"MILP with Gurobi, 15 min",all,10.6418,14.1067,11.3967,0.7544
+16,FM,"MILP with Gurobi, 15 min",low,0.7732,13.49,10.97,0.0573
+16,FM,"MILP with Gurobi, 15 min",medium,1.8714,13.99,11.19,0.1338
+16,FM,"MILP with Gurobi, 15 min",high,24.9826,14.84,12.03,1.6835
+16,FM,"MILP with HiGHS, 15 min",all,13.0548,14.2033,11.89,0.9191
+16,FM,"MILP with HiGHS, 15 min",low,3.7702,13.93,11.64,0.2707
+16,FM,"MILP with HiGHS, 15 min",medium,7.1694,13.89,11.61,0.5162
+16,FM,"MILP with HiGHS, 15 min",high,25.2205,14.79,12.42,1.7052
+16,VM,"PPO, best of 16",all,63.1994,13.074,10.038,4.834
+16,VM,"PPO, best of 16",low,54.0638,11.324,7.99,4.7743
+16,VM,"PPO, best of 16",medium,64.9893,13.156,9.962,4.9399
+16,VM,"PPO, best of 16",high,67.7988,14.742,12.162,4.599
+16,VM,"SA, same time",all,66.7865,15.5393,12.9867,4.2979
+16,VM,"SA, same time",low,57.9232,15.272,12.562,3.7928
+16,VM,"SA, same time",medium,68.8607,15.574,12.966,4.4215
+16,VM,"SA, same time",high,71.0037,15.772,13.432,4.5019
+16,VM,"MILP with Gurobi, 15 min",all,67.4972,15.4833,13.02,4.3593
+16,VM,"MILP with Gurobi, 15 min",low,59.404,15.32,12.76,3.8775
+16,VM,"MILP with Gurobi, 15 min",medium,70.0104,15.43,12.9,4.5373
+16,VM,"MILP with Gurobi, 15 min",high,70.8737,15.7,13.4,4.5143
+16,VM,"MILP with HiGHS, 15 min",all,60.4929,15.4533,13.0333,3.9146
+16,VM,"MILP with HiGHS, 15 min",low,49.867,15.18,12.62,3.285
+16,VM,"MILP with HiGHS, 15 min",medium,64.0295,15.48,13.11,4.1363
+16,VM,"MILP with HiGHS, 15 min",high,64.8664,15.7,13.37,4.1316

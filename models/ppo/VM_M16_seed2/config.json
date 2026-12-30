@@ -1,0 +1,25 @@
+{
+  "workstations": 16,
+  "change": "VM",
+  "periods": 4,
+  "episode_length": 128,
+  "d_model": 64,
+  "n_layers": 3,
+  "n_heads": 4,
+  "training": {
+    "seed": 2,
+    "steps": 3000000,
+    "clip": 0.1,
+    "threads": 2,
+    "n_envs": 64,
+    "n_steps": 128,
+    "epochs": 4,
+    "n_minibatches": 16,
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5
+  }
+}

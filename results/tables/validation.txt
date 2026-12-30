@@ -1,0 +1,46 @@
+TWO CHOICES ON THE USE OF PPO, ON THE VALIDATION SCENARIOS   (made by experiments/analyse/validation.py)
+
+cost: mean cost of the layouts, in % of that of the default layout; a negative difference is a gain
+95% interval of the difference: 24 scenarios for one kind of change, 48 for both
+
+
+THE RULE OF NO RETURN, policy trained on VM: 16 episodes with the rule, 18 without it
+
+case     without  with the rule  difference    95% interval
+-------  -------  -------------  ----------  --------------
+4 FM       18.59          15.96       -2.63  [-4.45, -0.81]
+4 VM       20.69          18.12       -2.57  [-3.88, -1.26]
+4 both     19.64          17.04       -2.60  [-3.68, -1.52]
+9 FM       20.58          19.21       -1.38  [-2.08, -0.68]
+9 VM       24.34          23.15       -1.19  [-1.58, -0.80]
+9 both     22.46          21.18       -1.28  [-1.67, -0.90]
+16 FM      22.08          20.89       -1.19  [-1.70, -0.68]
+16 VM      16.21          15.48       -0.73  [-1.01, -0.45]
+16 both    19.15          18.19       -0.96  [-1.25, -0.67]
+
+
+ONE POLICY FOR BOTH KINDS OF CHANGE: trained on VM - trained on FM, 16 episodes with the rule
+
+case     trained on FM  trained on VM  difference    95% interval
+-------  -------------  -------------  ----------  --------------
+4 FM             16.09          15.96       -0.13  [-0.89, +0.64]
+4 VM             17.98          18.12       +0.14  [-0.22, +0.50]
+4 both           17.03          17.04       +0.01  [-0.40, +0.41]
+9 FM             19.29          19.21       -0.08  [-0.53, +0.36]
+9 VM             23.23          23.15       -0.09  [-0.38, +0.21]
+9 both           21.26          21.18       -0.08  [-0.34, +0.17]
+16 FM            21.61          20.89       -0.72  [-1.30, -0.14]
+16 VM            16.13          15.48       -0.65  [-0.90, -0.40]
+16 both          18.87          18.19       -0.69  [-0.99, -0.38]
+
+
+MOVES THAT GO BACK TO A LAYOUT ALREADY VISITED: a single episode without the rule, policy trained on VM
+
+case    moves  moves back  share
+-----  ------  ----------  -----
+4 FM   19,200      18,808  98.0%
+4 VM   19,200      18,137  94.5%
+9 FM   34,560      32,548  94.2%
+9 VM   34,560      30,122  87.2%
+16 FM  61,440      58,745  95.6%
+16 VM  61,440      54,106  88.1%

@@ -1,0 +1,12 @@
+DEMANDS OF TWO EARLIER PAPERS, 4 WORKSTATIONS   (made by experiments/analyse/earlier_demands.py)
+
+SA: 10 runs of 31,000 layouts; PPO: 64 episodes with each of the 5 trained models; both from the default layout
+starting layout: cost of the starting layout of these papers
+
+demand  starting layout  optimum  found by SA  worst run of SA  found by PPO  worst run of PPO
+------  ---------------  -------  -----------  ---------------  ------------  ----------------
+T1                  720       80     10 of 10               80        5 of 5                80
+T2                 1060       40     10 of 10               40        5 of 5                40
+T3                 1280      240     10 of 10              240        5 of 5               240
+T4                 1080       40     10 of 10               40        5 of 5                40
+T5                  998       44     10 of 10               44        5 of 5                44

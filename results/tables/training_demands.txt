@@ -1,0 +1,21 @@
+TEST DEMANDS MET DURING THE TRAININGS   (made by experiments/analyse/training_demands.py)
+
+the 5 policies of each size trained on VM; each episode of a training has its own random demand
+
+workstations  trained model  episodes  different test demands  met in training  episodes with one
+------------  -------------  --------  ----------------------  ---------------  -----------------
+4             0                29,952                     619                0                  0
+4             1                29,952                     619                0                  0
+4             2                29,952                     619                1                  1
+4             3                29,952                     619                2                  2
+4             4                29,952                     619                1                  1
+9             0                27,776                     624                0                  0
+9             1                27,776                     624                0                  0
+9             2                27,776                     624                0                  0
+9             3                27,776                     624                0                  0
+9             4                27,776                     624                0                  0
+16            0                23,424                     624                0                  0
+16            1                23,424                     624                0                  0
+16            2                23,424                     624                0                  0
+16            3                23,424                     624                0                  0
+16            4                23,424                     624                0                  0

@@ -1,0 +1,70 @@
+COMPUTING TIMES   (made by experiments/analyse/computing_times.py)
+
+Intel Core Ultra 7 255HX, 32 GB; fast cores only, 4 jobs at a time; 2 threads per training, 1 thread for the rest
+
+
+TRAINING OF PPO: minutes per trained model, 5 models per workshop size, trained on VM changes
+
+workstations   mean    min    max
+------------  -----  -----  -----
+4               8.6    7.9    9.0
+9              30.9   29.6   31.5
+16            112.6  109.3  114.6
+
+
+ONE REDESIGN: seconds per demand change, from the layout in place. SA has the time of PPO
+
+case   method               mean   median  95% below      max
+-----  ----------------  -------  -------  ---------  -------
+4 FM   PPO, K = 1          0.032    0.032      0.034    0.048
+4 FM   PPO, K = 16         0.089    0.088      0.095    0.118
+4 FM   PPO, K = 64         0.245    0.243      0.264    0.305
+4 FM   MILP with Gurobi    0.155    0.087      0.541    1.618
+4 FM   MILP with HiGHS     0.936    0.441      3.306    4.600
+4 VM   PPO, K = 1          0.032    0.032      0.034    0.038
+4 VM   PPO, K = 16         0.089    0.088      0.095    0.108
+4 VM   PPO, K = 64         0.245    0.243      0.263    0.289
+4 VM   MILP with Gurobi    0.177    0.106      0.602    1.028
+4 VM   MILP with HiGHS     1.298    0.796      3.647    7.171
+9 FM   PPO, K = 1          0.065    0.065      0.068    0.076
+9 FM   PPO, K = 16         0.266    0.262      0.291    0.343
+9 FM   PPO, K = 64         0.880    0.867      0.977    1.069
+9 FM   MILP with Gurobi  258.148   30.992    900.299  900.334
+9 FM   MILP with HiGHS   585.651  900.491    901.011  908.240
+9 VM   PPO, K = 1          0.065    0.065      0.069    0.086
+9 VM   PPO, K = 16         0.267    0.267      0.290    0.356
+9 VM   PPO, K = 64         0.886    0.886      0.971    1.124
+9 VM   MILP with Gurobi  246.836   43.291    900.308  900.354
+9 VM   MILP with HiGHS   597.032  900.527    901.032  901.583
+16 FM  PPO, K = 1          0.172    0.172      0.187    0.254
+16 FM  PPO, K = 16         1.344    1.371      1.544    1.827
+16 FM  PPO, K = 64         5.203    5.328      5.935    7.120
+16 FM  MILP with Gurobi  712.183  900.835    901.226  901.624
+16 FM  MILP with HiGHS   821.488  902.128    910.871  949.199
+16 VM  PPO, K = 1          0.171    0.171      0.185    0.227
+16 VM  PPO, K = 16         1.344    1.349      1.549    1.828
+16 VM  PPO, K = 64         5.216    5.246      5.998    7.005
+16 VM  MILP with Gurobi  742.856  900.812    901.396  901.578
+16 VM  MILP with HiGHS   843.237  902.526    918.514  970.482
+
+
+WHEN IS ONE TRAINING REPAID? Against a solver, by the time saved at each redesign
+
+to equal: mean time that the solver needs to find a layout as cheap as that of PPO (15 minutes if it never does)
+repaid after: number of redesigns after which this time, minus that of PPO, is more than the time of one training
+Against SA, a training is never repaid: with the same time, PPO is never significantly better (equal_time.txt)
+
+case    K   training  Gurobi to equal  Gurobi repaid after  HiGHS to equal  HiGHS repaid after
+-----  --  ---------  ---------------  -------------------  --------------  ------------------
+4 FM   16    8.6 min            0.0 s                never           0.6 s               1,098
+4 FM   64    8.6 min            0.0 s                never           0.6 s               1,631
+4 VM   16    8.6 min            0.0 s                never           0.7 s                 853
+4 VM   64    8.6 min            0.0 s                never           0.7 s               1,152
+9 FM   16   30.9 min           40.3 s                   46         238.3 s                   8
+9 FM   64   30.9 min           69.7 s                   27         281.6 s                   7
+9 VM   16   30.9 min           28.4 s                   66         187.1 s                  10
+9 VM   64   30.9 min           43.0 s                   44         238.0 s                   8
+16 FM  16  112.6 min          284.0 s                   24         619.7 s                  11
+16 FM  64  112.6 min          343.9 s                   20         650.1 s                  10
+16 VM  16  112.6 min          192.9 s                   35         566.6 s                  12
+16 VM  64  112.6 min          237.5 s                   29         620.3 s                  11

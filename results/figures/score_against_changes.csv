@@ -1,0 +1,49 @@
+workstations,change,method,changed,score
+4,FM,PPO,0.7567,94.819
+4,FM,PPO,0.8313,96.754
+4,FM,PPO,0.8133,98.227
+4,FM,"SA, same time",0.89,99.252
+4,FM,"SA, same time",0.8,99.819
+4,FM,"SA, same time",0.7413,99.989
+4,FM,"Gurobi, 15 minutes",1.1233,100.0
+4,FM,"HiGHS, 15 minutes",1.0567,100.0
+9,FM,PPO,2.7053,90.876
+9,FM,PPO,3.0167,97.031
+9,FM,PPO,3.0653,98.348
+9,FM,"SA, same time",3.9727,93.971
+9,FM,"SA, same time",4.0493,97.021
+9,FM,"SA, same time",4.054,98.405
+9,FM,"Gurobi, 15 minutes",5.9967,100.0
+9,FM,"HiGHS, 15 minutes",6.3867,99.017
+16,FM,PPO,4.4287,93.203
+16,FM,PPO,6.162,99.354
+16,FM,PPO,6.6047,100.675
+16,FM,"SA, same time",8.2367,95.519
+16,FM,"SA, same time",8.624,99.915
+16,FM,"SA, same time",8.786,101.662
+16,FM,"Gurobi, 15 minutes",14.1067,100.0
+16,FM,"HiGHS, 15 minutes",14.2033,94.876
+4,VM,PPO,2.5853,95.467
+4,VM,PPO,2.7333,97.557
+4,VM,PPO,2.6913,98.358
+4,VM,"SA, same time",2.8933,98.571
+4,VM,"SA, same time",2.752,99.673
+4,VM,"SA, same time",2.7027,99.98
+4,VM,"Gurobi, 15 minutes",2.81,100.0
+4,VM,"HiGHS, 15 minutes",2.73,100.0
+9,VM,PPO,6.4953,89.167
+9,VM,PPO,7.126,95.714
+9,VM,PPO,7.3433,97.193
+9,VM,"SA, same time",7.858,92.401
+9,VM,"SA, same time",8.0667,95.691
+9,VM,"SA, same time",8.0827,97.69
+9,VM,"Gurobi, 15 minutes",8.3067,100.0
+9,VM,"HiGHS, 15 minutes",8.3933,98.898
+16,VM,PPO,11.406,90.477
+16,VM,PPO,13.074,97.527
+16,VM,PPO,13.2,99.284
+16,VM,"SA, same time",15.3227,93.831
+16,VM,"SA, same time",15.5393,99.366
+16,VM,"SA, same time",15.5653,101.569
+16,VM,"Gurobi, 15 minutes",15.4833,100.0
+16,VM,"HiGHS, 15 minutes",15.4533,94.476

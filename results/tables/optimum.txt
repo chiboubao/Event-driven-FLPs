@@ -1,0 +1,27 @@
+HOW OFTEN IS A PROVEN OPTIMUM FOUND?   (made by experiments/analyse/optimum.py)
+
+proven: demand changes, out of 300, whose optimum is proven by Gurobi
+found: share of the runs (5 per change) that find the proven optimum
+score: 0 = default layout, 100 = optimum; extra: total cost above that of the optima. Changes with a proven optimum only
+others: score of the other changes, 100 = best layout of Gurobi after 15 minutes, which may be dearer than the optimum
+
+case   proven   K    time  found by PPO  found by SA  score PPO  score SA  extra PPO  extra SA  others PPO  others SA
+-----  ------  --  ------  ------------  -----------  ---------  --------  ---------  --------  ----------  ---------
+4 FM      300   1  0.03 s           44%          83%       94.8      99.3     +32.6%     +4.9%           -          -
+4 FM      300  16  0.09 s           65%          95%       96.8      99.8     +21.6%     +1.2%           -          -
+4 FM      300  64  0.24 s           80%          99%       98.2     100.0     +11.9%     +0.1%           -          -
+4 VM      300   1  0.03 s           45%          70%       95.5      98.6     +24.1%     +8.0%           -          -
+4 VM      300  16  0.09 s           70%          92%       97.6      99.7     +12.6%     +1.9%           -          -
+4 VM      300  64  0.24 s           81%          99%       98.4     100.0      +8.4%     +0.1%           -          -
+9 FM      250   1  0.07 s            9%          17%       91.7      94.3     +33.9%    +24.1%        86.7       92.1
+9 FM      250  16  0.27 s           41%          33%       97.5      97.2     +11.4%    +11.7%        94.6       96.1
+9 FM      250  64  0.88 s           54%          47%       98.4      98.4      +7.6%     +6.2%        97.9       98.2
+9 VM      260   1  0.07 s            8%          14%       89.4      92.5     +45.6%    +31.2%        87.9       91.7
+9 VM      260  16  0.27 s           24%          21%       95.8      95.7     +18.8%    +17.3%        95.0       95.6
+9 VM      260  64  0.89 s           32%          33%       97.3      97.6     +12.5%     +9.4%        96.6       98.0
+16 FM      75   1  0.17 s           25%          35%       95.5      97.5    +119.9%    +66.6%        92.4       94.9
+16 FM      75  16  1.34 s           46%          43%       98.5      98.8     +43.1%    +31.9%        99.6      100.3
+16 FM      75  64  5.20 s           53%          47%       98.9      99.3     +33.7%    +17.9%       101.3      102.5
+16 VM      66   1  0.17 s           17%          25%       91.7      95.1    +126.5%    +74.8%        90.1       93.5
+16 VM      66  16  1.34 s           38%          44%       97.3      98.1     +44.7%    +27.5%        97.6       99.7
+16 VM      66  64  5.22 s           47%          55%       98.2      99.0     +32.0%    +17.1%        99.6      102.3

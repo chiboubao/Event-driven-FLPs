@@ -1,0 +1,9 @@
+# The versions used for the paper, with Python 3.11.
+numpy==1.24.3
+scipy==1.15.3
+torch==2.2.1
+numba==0.58.1
+matplotlib==3.10.9
+pillow==13.0.0
+# Only for the MILP with Gurobi; it needs a licence (free for academics):
+# gurobipy==14.0.0

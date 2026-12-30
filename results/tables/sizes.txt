@@ -1,0 +1,13 @@
+SIZE OF THE PROBLEM AND OF THE MILP   (made by experiments/analyse/sizes.py)
+
+workstations                                4        9       16
+------------------------------------  -------  -------  -------
+layouts, one per family of 8          4.8e+05  2.3e+16  1.7e+33
+positions of a pickup point                36       72      120
+moves of PPO and simulated annealing       34       99      232
+moves in an episode of PPO                 40       72      128
+different demands of the test             619      624      624
+flows, mean                               4.9     10.2     17.6
+binary variables                          320    1,620    5,120
+all variables, mean                     8,010   59,583  272,674
+constraints, mean                         435    1,634    4,491

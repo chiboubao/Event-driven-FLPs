@@ -1,0 +1,13 @@
+TEMPERATURES OF SIMULATED ANNEALING   (made by experiments/analyse/temperatures.py)
+
+cost: mean cost in % of that of the default layout, over 180 runs on the tuning scenarios, from the layout in place
+minutes: computing time of simulated annealing for all the pairs, one run at a time
+
+case   pairs      best pair  its cost  median cost  worst cost     worst pair  minutes
+-----  -----  -------------  --------  -----------  ----------  -------------  -------
+4 FM      23    0.5 -> 0.02     16.8%        17.3%       31.1%  0.01 -> 0.002        6
+4 VM      23    0.2 -> 0.02     16.3%        17.0%       26.8%  0.01 -> 0.002        6
+9 FM      23   0.02 -> 0.01     17.0%        18.1%       21.5%  0.01 -> 0.002       18
+9 VM      23   0.02 -> 0.01     21.7%        23.2%       27.4%  0.01 -> 0.002       19
+16 FM     23  0.02 -> 0.005     16.2%        17.8%       28.3%      1 -> 0.02       81
+16 VM     23  0.02 -> 0.005     20.0%        21.5%       33.2%      1 -> 0.02       83

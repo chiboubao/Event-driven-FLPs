@@ -1,0 +1,482 @@
+{
+"val_M9_VM_low_01|0": {
+"default": 3370.0,
+"reference": 1292.0
+},
+"val_M9_VM_low_01|1": {
+"default": 2704.0,
+"reference": 1148.0
+},
+"val_M9_VM_low_01|2": {
+"default": 2270.0,
+"reference": 898.0
+},
+"val_M9_VM_low_01|3": {
+"default": 2562.0,
+"reference": 959.0
+},
+"val_M9_VM_low_01|4": {
+"default": 1932.0,
+"reference": 748.0
+},
+"val_M9_VM_low_02|0": {
+"default": 1310.0,
+"reference": 80.0
+},
+"val_M9_VM_low_02|1": {
+"default": 534.0,
+"reference": 0.0
+},
+"val_M9_VM_low_02|2": {
+"default": 482.0,
+"reference": 45.0
+},
+"val_M9_VM_low_02|3": {
+"default": 546.0,
+"reference": 90.0
+},
+"val_M9_VM_low_02|4": {
+"default": 2024.0,
+"reference": 268.0
+},
+"val_M9_VM_low_03|0": {
+"default": 2386.0,
+"reference": 414.0
+},
+"val_M9_VM_low_03|1": {
+"default": 1776.0,
+"reference": 200.0
+},
+"val_M9_VM_low_03|2": {
+"default": 1696.0,
+"reference": 69.0
+},
+"val_M9_VM_low_03|3": {
+"default": 2800.0,
+"reference": 714.0
+},
+"val_M9_VM_low_03|4": {
+"default": 2826.0,
+"reference": 762.0
+},
+"val_M9_VM_low_04|0": {
+"default": 3220.0,
+"reference": 1290.0
+},
+"val_M9_VM_low_04|1": {
+"default": 4492.0,
+"reference": 1771.0
+},
+"val_M9_VM_low_04|2": {
+"default": 3986.0,
+"reference": 1125.0
+},
+"val_M9_VM_low_04|3": {
+"default": 3694.0,
+"reference": 1431.0
+},
+"val_M9_VM_low_04|4": {
+"default": 4194.0,
+"reference": 1280.0
+},
+"val_M9_VM_low_05|0": {
+"default": 884.0,
+"reference": 85.0
+},
+"val_M9_VM_low_05|1": {
+"default": 852.0,
+"reference": 40.0
+},
+"val_M9_VM_low_05|2": {
+"default": 930.0,
+"reference": 124.0
+},
+"val_M9_VM_low_05|3": {
+"default": 1688.0,
+"reference": 288.0
+},
+"val_M9_VM_low_05|4": {
+"default": 1214.0,
+"reference": 0.0
+},
+"val_M9_VM_low_06|0": {
+"default": 1472.0,
+"reference": 294.0
+},
+"val_M9_VM_low_06|1": {
+"default": 1946.0,
+"reference": 567.0
+},
+"val_M9_VM_low_06|2": {
+"default": 1124.0,
+"reference": 357.0
+},
+"val_M9_VM_low_06|3": {
+"default": 1226.0,
+"reference": 362.0
+},
+"val_M9_VM_low_06|4": {
+"default": 2444.0,
+"reference": 865.0
+},
+"val_M9_VM_low_07|0": {
+"default": 1260.0,
+"reference": 135.0
+},
+"val_M9_VM_low_07|1": {
+"default": 708.0,
+"reference": 70.0
+},
+"val_M9_VM_low_07|2": {
+"default": 1006.0,
+"reference": 115.0
+},
+"val_M9_VM_low_07|3": {
+"default": 1064.0,
+"reference": 266.0
+},
+"val_M9_VM_low_07|4": {
+"default": 1444.0,
+"reference": 358.0
+},
+"val_M9_VM_low_08|0": {
+"default": 2364.0,
+"reference": 699.0
+},
+"val_M9_VM_low_08|1": {
+"default": 2886.0,
+"reference": 595.0
+},
+"val_M9_VM_low_08|2": {
+"default": 3556.0,
+"reference": 1118.0
+},
+"val_M9_VM_low_08|3": {
+"default": 3350.0,
+"reference": 957.0
+},
+"val_M9_VM_low_08|4": {
+"default": 4406.0,
+"reference": 1312.0
+},
+"val_M9_VM_medium_01|0": {
+"default": 1064.0,
+"reference": 33.0
+},
+"val_M9_VM_medium_01|1": {
+"default": 2878.0,
+"reference": 419.0
+},
+"val_M9_VM_medium_01|2": {
+"default": 1344.0,
+"reference": 229.0
+},
+"val_M9_VM_medium_01|3": {
+"default": 2452.0,
+"reference": 564.0
+},
+"val_M9_VM_medium_01|4": {
+"default": 2298.0,
+"reference": 191.0
+},
+"val_M9_VM_medium_02|0": {
+"default": 2294.0,
+"reference": 546.0
+},
+"val_M9_VM_medium_02|1": {
+"default": 3230.0,
+"reference": 1198.0
+},
+"val_M9_VM_medium_02|2": {
+"default": 3366.0,
+"reference": 1338.0
+},
+"val_M9_VM_medium_02|3": {
+"default": 2100.0,
+"reference": 727.0
+},
+"val_M9_VM_medium_02|4": {
+"default": 1680.0,
+"reference": 322.0
+},
+"val_M9_VM_medium_03|0": {
+"default": 564.0,
+"reference": 36.0
+},
+"val_M9_VM_medium_03|1": {
+"default": 826.0,
+"reference": 125.0
+},
+"val_M9_VM_medium_03|2": {
+"default": 228.0,
+"reference": 0.0
+},
+"val_M9_VM_medium_03|3": {
+"default": 328.0,
+"reference": 10.0
+},
+"val_M9_VM_medium_03|4": {
+"default": 320.0,
+"reference": 36.0
+},
+"val_M9_VM_medium_04|0": {
+"default": 654.0,
+"reference": 5.0
+},
+"val_M9_VM_medium_04|1": {
+"default": 816.0,
+"reference": 24.0
+},
+"val_M9_VM_medium_04|2": {
+"default": 164.0,
+"reference": 0.0
+},
+"val_M9_VM_medium_04|3": {
+"default": 410.0,
+"reference": 15.0
+},
+"val_M9_VM_medium_04|4": {
+"default": 664.0,
+"reference": 96.0
+},
+"val_M9_VM_medium_05|0": {
+"default": 2248.0,
+"reference": 696.0
+},
+"val_M9_VM_medium_05|1": {
+"default": 2702.0,
+"reference": 580.0
+},
+"val_M9_VM_medium_05|2": {
+"default": 1090.0,
+"reference": 361.0
+},
+"val_M9_VM_medium_05|3": {
+"default": 1472.0,
+"reference": 306.0
+},
+"val_M9_VM_medium_05|4": {
+"default": 1362.0,
+"reference": 382.0
+},
+"val_M9_VM_medium_06|0": {
+"default": 756.0,
+"reference": 0.0
+},
+"val_M9_VM_medium_06|1": {
+"default": 1282.0,
+"reference": 230.0
+},
+"val_M9_VM_medium_06|2": {
+"default": 1226.0,
+"reference": 168.0
+},
+"val_M9_VM_medium_06|3": {
+"default": 1088.0,
+"reference": 144.0
+},
+"val_M9_VM_medium_06|4": {
+"default": 1018.0,
+"reference": 120.0
+},
+"val_M9_VM_medium_07|0": {
+"default": 3870.0,
+"reference": 1302.0
+},
+"val_M9_VM_medium_07|1": {
+"default": 2616.0,
+"reference": 905.0
+},
+"val_M9_VM_medium_07|2": {
+"default": 2922.0,
+"reference": 832.0
+},
+"val_M9_VM_medium_07|3": {
+"default": 1738.0,
+"reference": 446.0
+},
+"val_M9_VM_medium_07|4": {
+"default": 2992.0,
+"reference": 450.0
+},
+"val_M9_VM_medium_08|0": {
+"default": 3192.0,
+"reference": 468.0
+},
+"val_M9_VM_medium_08|1": {
+"default": 2866.0,
+"reference": 748.0
+},
+"val_M9_VM_medium_08|2": {
+"default": 2900.0,
+"reference": 625.0
+},
+"val_M9_VM_medium_08|3": {
+"default": 4172.0,
+"reference": 1158.0
+},
+"val_M9_VM_medium_08|4": {
+"default": 2418.0,
+"reference": 366.0
+},
+"val_M9_VM_high_01|0": {
+"default": 2738.0,
+"reference": 690.0
+},
+"val_M9_VM_high_01|1": {
+"default": 1118.0,
+"reference": 167.0
+},
+"val_M9_VM_high_01|2": {
+"default": 1218.0,
+"reference": 0.0
+},
+"val_M9_VM_high_01|3": {
+"default": 2922.0,
+"reference": 949.0
+},
+"val_M9_VM_high_01|4": {
+"default": 2996.0,
+"reference": 871.0
+},
+"val_M9_VM_high_02|0": {
+"default": 1812.0,
+"reference": 370.0
+},
+"val_M9_VM_high_02|1": {
+"default": 2334.0,
+"reference": 588.0
+},
+"val_M9_VM_high_02|2": {
+"default": 1366.0,
+"reference": 213.0
+},
+"val_M9_VM_high_02|3": {
+"default": 1128.0,
+"reference": 216.0
+},
+"val_M9_VM_high_02|4": {
+"default": 2368.0,
+"reference": 714.0
+},
+"val_M9_VM_high_03|0": {
+"default": 1962.0,
+"reference": 576.0
+},
+"val_M9_VM_high_03|1": {
+"default": 2842.0,
+"reference": 1004.0
+},
+"val_M9_VM_high_03|2": {
+"default": 836.0,
+"reference": 187.0
+},
+"val_M9_VM_high_03|3": {
+"default": 708.0,
+"reference": 40.0
+},
+"val_M9_VM_high_03|4": {
+"default": 2410.0,
+"reference": 820.0
+},
+"val_M9_VM_high_04|0": {
+"default": 3242.0,
+"reference": 738.0
+},
+"val_M9_VM_high_04|1": {
+"default": 1674.0,
+"reference": 165.0
+},
+"val_M9_VM_high_04|2": {
+"default": 2510.0,
+"reference": 540.0
+},
+"val_M9_VM_high_04|3": {
+"default": 1638.0,
+"reference": 130.0
+},
+"val_M9_VM_high_04|4": {
+"default": 1484.0,
+"reference": 348.0
+},
+"val_M9_VM_high_05|0": {
+"default": 1176.0,
+"reference": 84.0
+},
+"val_M9_VM_high_05|1": {
+"default": 1444.0,
+"reference": 285.0
+},
+"val_M9_VM_high_05|2": {
+"default": 3204.0,
+"reference": 959.0
+},
+"val_M9_VM_high_05|3": {
+"default": 2882.0,
+"reference": 847.0
+},
+"val_M9_VM_high_05|4": {
+"default": 1724.0,
+"reference": 221.0
+},
+"val_M9_VM_high_06|0": {
+"default": 1254.0,
+"reference": 116.0
+},
+"val_M9_VM_high_06|1": {
+"default": 970.0,
+"reference": 282.0
+},
+"val_M9_VM_high_06|2": {
+"default": 2534.0,
+"reference": 810.0
+},
+"val_M9_VM_high_06|3": {
+"default": 1350.0,
+"reference": 126.0
+},
+"val_M9_VM_high_06|4": {
+"default": 2462.0,
+"reference": 599.0
+},
+"val_M9_VM_high_07|0": {
+"default": 1862.0,
+"reference": 400.0
+},
+"val_M9_VM_high_07|1": {
+"default": 3346.0,
+"reference": 958.0
+},
+"val_M9_VM_high_07|2": {
+"default": 1148.0,
+"reference": 40.0
+},
+"val_M9_VM_high_07|3": {
+"default": 1372.0,
+"reference": 125.0
+},
+"val_M9_VM_high_07|4": {
+"default": 1642.0,
+"reference": 293.0
+},
+"val_M9_VM_high_08|0": {
+"default": 2456.0,
+"reference": 630.0
+},
+"val_M9_VM_high_08|1": {
+"default": 268.0,
+"reference": 5.0
+},
+"val_M9_VM_high_08|2": {
+"default": 2186.0,
+"reference": 551.0
+},
+"val_M9_VM_high_08|3": {
+"default": 1374.0,
+"reference": 355.0
+},
+"val_M9_VM_high_08|4": {
+"default": 3652.0,
+"reference": 1000.0
+}
+}
