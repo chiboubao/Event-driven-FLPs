@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "event-driven-flp"
+name = "event-driven-flps"
 version = "1.0.0"
 description = "Facility layout redesign under unexpected demand changes: exact, heuristic and learning methods"
 readme = "README.md"
@@ -21,7 +21,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/chiboubao/event-driven-flp"
+Repository = "https://github.com/chiboubao/Event-driven-FLPs"
 
 [project.optional-dependencies]
 gurobi = ["gurobipy>=12"]

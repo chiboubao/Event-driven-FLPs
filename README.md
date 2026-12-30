@@ -53,8 +53,8 @@ place. All the tables are in [`results/tables/`](results/tables).
 With Python 3.11, the version used for the paper:
 
 ```
-git clone https://github.com/chiboubao/event-driven-flp.git
-cd event-driven-flp
+git clone https://github.com/chiboubao/Event-driven-FLPs.git
+cd Event-driven-FLPs
 pip install -r requirements.txt
 ```
 
